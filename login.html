@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOGIN</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #2d3436;
+    }
+
+    .Homepage {
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      width: 400px;
+    }
+
+    .Homepage center {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #3498db;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-top: 15px;
+      font-weight: 500;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="number"],
+    input[type="date"] {
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #3498db;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    }
+
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 0;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: linear-gradient(to right, #3498db, #2980b9);
+      transition: 0.3s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #2980b9, #2c3e50);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    a {
+      text-align: center;
+      display: block;
+      margin-top: 15px;
+      color: #3498db;
+      font-weight: 500;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+  <div class="Homepage">
+    <center>LOGIN</center>
+    <form>
+      <label>First Name:</label>
+      <input type="text" placeholder="First name" />
+
+      <label>Last Name:</label>
+      <input type="text" placeholder="Last name" />
+
+      <label for="dob">Date Of Birth:</label>
+      <input type="date" id="dob">
+
+      <label for="nationality">Nationality:</label>
+      <input type="text" id="nationality" placeholder="Nationality">
+
+      <label>Phone Number:</label>
+      <input type="number" placeholder="Phone Number" />
+
+      <label>Travel Preferences:</label>
+      <div class="checkbox-group">
+        <div class="checkbox-item">
+          <input type="checkbox" id="solo">
+          <label for="solo">Solo</label>
+        </div>
+        <div class="checkbox-item">
+          <input type="checkbox" id="group">
+          <label for="group">Group</label>
+        </div>
+        <div class="checkbox-item">
+          <input type="checkbox" id="adventure">
+          <label for="adventure">Adventure</label>
+        </div>
+        <div class="checkbox-item">
+          <input type="checkbox" id="beach">
+          <label for="beach">Beach</label>
+        </div>
+      </div>
+
+      <label>Password:</label>
+      <input type="password" placeholder="Password" />
+
+      <label>Confirm Password:</label>
+      <input type="password" placeholder="Password" />
+
+      <button>REGISTER</button>
+      <a href="PROFILE SETUP.html">If Already Registered then click here..</a>
+    </form>
+  </div>
+  <script src="auth.js"></script>
+</body>
+</html>

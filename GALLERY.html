@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GALLERY</title>
+  <link rel="stylesheet" href="STYLE.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      padding: 20px;
+  padding: 0; 
+  margin: 0; 
+}
+    
+
+    .destination {
+      margin-bottom: 40px;
+    }
+
+    .destination h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 180px;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (max-width: 600px) {
+      .gallery img {
+        width: 120px;
+        height: 120px;
+      }
+
+      .destination h2 {
+        font-size: 22px;
+      }
+    }
+  </style> 
+</head>
+<body>
+
+  <header>
+  <h1>Welcome to NEXATRAVEL</h1>
+</header>
+<br>
+<nav>
+   <a href="LOGIN.html">Login</a>
+    <a href="HOME.html">Home</a>
+    <a href="DESTINATIONS.html">Destinations</a>
+    <a href="TRAVEL ITINERARIES.html">Itineraries</a>
+    <a href="BOOKING.html">Booking</a>
+    <a href="GALLERY.html">Gallery</a>
+    <a href="CONTACT.html">Contact</a>
+  
+</nav>
+<br>
+
+  <h1>Travel Gallery</h1>
+
+  <div class="destination">
+    <h2>Singapore</h2>
+    <div class="gallery">
+      <img src="singapore 1.jpg" alt="Singapore">
+      <img src="singapore 3.jpg" alt="Singapore">
+      <img src="singapore 5.jpg" alt="Singapore">
+      <img src="singapore 6.jpg" alt="Singapore">
+      <img src="singapore 2.jpg" alt="Singapore">
+      <img src="singapore 4.jpg" alt="Singapore">
+    </div>
+  </div>
+
+  <div class="destination">
+    <h2>Thailand</h2>
+    <div class="gallery">
+      <img src="thailand 1.jpg" alt="Thailand">
+      <img src="thailand 2.jpg" alt="Thailand">
+      <img src="thailand 3.jpg" alt="Thailand">
+      <img src="thailand 4.jpg" alt="Thailand">
+      <img src="thailand 6.jpg" alt="Thailand">
+      <img src="thailand 5.jpg" alt="Thailand">
+    </div>
+  </div>
+
+  <div class="destination">
+    <h2>Vietnam</h2>
+    <div class="gallery">
+      <img src="vietnam 1.jpg" alt="Vietnam">
+      <img src="vietnam 2.jpg" alt="Vietnam">
+      <img src="vietnam 5.jpg" alt="Vietnam">
+      <img src="vietnam 4.jpg" alt="Vietnam">
+      <img src="vietnam 6.jpg" alt="Vietnam">
+      <img src="vietnam 3.jpg" alt="Vietnam">
+    </div>
+  </div>
+
+  <div class="destination">
+    <h2>Dubai</h2>
+    <div class="gallery">
+      <img src="dubai 1.jpg" alt="Dubai">
+      <img src="dubai 2.jpg" alt="Dubai">
+      <img src="dubai 6.jpg" alt="Dubai">
+      <img src="dubai 3.jpg" alt="Dubai">
+      <img src="dubai 4.jpg" alt="Dubai">
+      <img src="dubai 5.jpg" alt="Dubai">
+    </div>
+  </div>
+
+<div class="destination">
+  <h2>Jaipur</h2>
+  <div class="gallery">
+    <img src="jaipur 2.jpg" alt="Jaipur">
+    <img src="jaipur 1.jpg" alt="Jaipur">
+    <img src="jaipur 3.jpg" alt="Jaipur">
+    <img src="jaipur 6.jpg" alt="Jaipur">
+    <img src="jaipur 5.jpg" alt="Jaipur">
+    <img src="jaipur 4.jpg" alt="Jaipur">
+  </div>
+</div>
+
+<div class="destination">
+  <h2>Goa</h2>
+  <div class="gallery">
+    <img src="goa3.jpg" alt="Goa">
+    <img src="goa 6.jpg" alt="Goa">
+    <img src="goa 2.jpg" alt="Goa">
+    <img src="goa1.webp" alt="Goa">
+    <img src="goa 5.jpg" alt="Goa">
+    <img src="goa 4.jpg" alt="Goa">
+  </div>
+</div>
+
+<div class="destination">
+  <h2>Manali</h2>
+  <div class="gallery">
+    <img src="manali 1.jpg" alt="Manali">
+    <img src="manali 2.jpg" alt="Manali">
+    <img src="manali 3.jpg" alt="Manali">
+    <img src="manali 5.jpg" alt="Manali">
+    <img src="manali 4.jpg" alt="Manali">
+    <img src="manali 6.jpg" alt="Manali">
+  </div>
+</div>
+
+</body>
+</html>

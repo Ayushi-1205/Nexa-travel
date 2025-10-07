@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TRAVEL TIPS</title>
+  <link rel="stylesheet" href="STYLE.css">
+  <style>
+  
+    section {
+      margin: 30px auto;
+      padding: 20px 30px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      max-width: 900px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      border-bottom: 2px solid #0077b6;
+      padding-bottom: 6px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    strong {
+      color: #03045e;
+    }
+    
+    h2 + p {
+      text-align: center;
+      font-style: italic;
+      margin-top: 20px;
+      font-size: 17px;
+      color: #444;
+    }
+
+    /* Dropdown/Popup Styles */
+    .section-dropdown {
+      display: none;
+      background-color: #f8f9fa;
+      padding: 15px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border-left: 3px solid #3498db;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .section-header {
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .section-header::after {
+      content: "+";
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    /* Hide the checkbox */
+    .dropdown-toggle {
+      display: none;
+    }
+
+    /* Show content when checkbox is checked */
+    .dropdown-toggle:checked ~ .section-dropdown {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    /* Change icon when checked */
+    .dropdown-toggle:checked + .section-header::after {
+      content: "-";
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style> 
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to NEXATRAVEL</h1>
+  </header>
+  <br>
+  <nav>
+    <a href="LOGIN.html">Login</a>
+    <a href="HOME.html">Home</a>
+    <a href="DESTINATIONS.html">Destinations</a>
+    <a href="TRAVEL ITINERARIES.html">Itineraries</a>
+    <a href="BOOKING.html">Booking</a>
+    <a href="GALLERY.html">Gallery</a>
+    <a href="CONTACT.html">Contact</a>
+  </nav>
+  <br>
+
+  <h1>Travel Tips</h1>
+
+  <section>
+    <input type="checkbox" id="tip1" class="dropdown-toggle" checked>
+    <label for="tip1" class="section-header">
+      <h2>Tip of the Day</h2>
+    </label>
+    <div class="section-dropdown">
+      <p>Keep a digital and printed copy of your passport and visa — especially useful in case of loss or emergency.</p>
+    </div>
+  </section>
+
+  <section>
+    <input type="checkbox" id="tip2" class="dropdown-toggle">
+    <label for="tip2" class="section-header">
+      <h2>Packing Tips</h2>
+    </label>
+    <div class="section-dropdown">
+      <ul>
+        <li><strong>Singapore:</strong> Light, breathable clothing — humidity is high year-round. Don't forget an umbrella for sudden showers.</li>
+        <li><strong>Dubai:</strong> Loose cotton clothes, sunglasses, and sunscreen. Conservative attire recommended when visiting mosques.</li>
+        <li><strong>Vietnam:</strong> Pack light layers; weather varies between regions. Bring bug repellent for rural areas.</li>
+        <li><strong>Thailand:</strong> Flip-flops for beach areas, modest clothing for temples, and rain gear during monsoon season.</li>
+        <li><strong>Jaipur:</strong> Light cotton clothes, comfortable walking shoes, sunglasses. Shawl or scarf for visiting temples.</li>
+        <li><strong>Goa:</strong> Swimwear, beach cover-ups, flip-flops, sunscreen. Light jacket for evenings.</li>
+        <li><strong>Manali:</strong> Warm layers, waterproof jacket, trekking shoes. Sunglasses and sunscreen for high altitude.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <input type="checkbox" id="tip3" class="dropdown-toggle">
+    <label for="tip3" class="section-header">
+      <h2>Visa Advice</h2>
+    </label>
+    <div class="section-dropdown">
+      <ul>
+        <li><strong>Singapore:</strong> Tourist visa required for Indian citizens — apply online or through an agent.</li>
+        <li><strong>Dubai:</strong> Visa on Arrival available for Indian passport holders with US/UK/Schengen visa; otherwise, apply in advance.</li>
+        <li><strong>Vietnam:</strong> e-Visa available. Apply online 5–7 days before travel.</li>
+        <li><strong>Thailand:</strong> Visa on Arrival available for Indians (15 days stay). Keep passport-sized photos and application fee ready.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <input type="checkbox" id="tip4" class="dropdown-toggle">
+    <label for="tip4" class="section-header">
+      <h2>Health & Safety</h2>
+    </label>
+    <div class="section-dropdown">
+      <ul>
+        <li><strong>Singapore:</strong> Very safe. Tap water is drinkable. Always carry water in hot weather.</li>
+        <li><strong>Dubai:</strong> Stay hydrated and avoid heatstroke. Respect local laws and customs.</li>
+        <li><strong>Vietnam:</strong> Use bottled water. Carry meds for motion sickness if cruising Halong Bay.</li>
+        <li><strong>Thailand:</strong> Watch for spicy food if you have a sensitive stomach. Mosquito repellent is a must in tropical areas.</li>
+        <li><strong>Jaipur:</strong> Stay hydrated in the desert climate. Beware of street food if you have a sensitive stomach.</li>
+        <li><strong>Goa:</strong> Swim only in designated safe areas. Be cautious of strong currents.</li>
+        <li><strong>Manali:</strong> Acclimatize to altitude gradually. Watch for symptoms of altitude sickness.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <input type="checkbox" id="tip5" class="dropdown-toggle">
+    <label for="tip5" class="section-header">
+      <h2>Scams to Avoid</h2>
+    </label>
+    <div class="section-dropdown">
+      <ul>
+        <li><strong>Singapore:</strong> Rare, but avoid overcharged taxis — prefer Grab app for transport.</li>
+        <li><strong>Dubai:</strong> Be cautious of "too good to be true" deals in electronics markets.</li>
+        <li><strong>Vietnam:</strong> Always agree on taxi or cyclo price beforehand.</li>
+        <li><strong>Thailand:</strong> Beware of "closed temple" scams — stick to trusted guides and operators.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <input type="checkbox" id="tip6" class="dropdown-toggle">
+    <label for="tip6" class="section-header">
+      <h2>Culture & Language</h2>
+    </label>
+    <div class="section-dropdown">
+      <ul>
+        <li><strong>Singapore:</strong> English is widely spoken. Respect multicultural norms and public cleanliness.</li>
+        <li><strong>Dubai:</strong> Greet with "As-salamu alaykum" and avoid public displays of affection.</li>
+        <li><strong>Vietnam:</strong> Learn "Xin chào" (hello) and "Cảm ơn" (thank you) for friendly interactions.</li>
+        <li><strong>Thailand:</strong> The traditional greeting is a "wai" (hands together, slight bow). Don't touch anyone's head — it's considered disrespectful.</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2>Share These Tips</h2>
+  <p>Share this guide with fellow travelers to help them travel smarter and safer!</p>
+</body>
+</html>
